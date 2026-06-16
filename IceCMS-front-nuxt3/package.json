@@ -18,7 +18,7 @@
     "dayjs": "^1.11.13",
     "element-plus": "^2.9.3",
     "lodash-unified": "^1.0.3",
-    "nuxt": "^3.15.2",
+    "nuxt": "^3.21.6",
     "ohash": "^1.1.4",
     "prismjs": "^1.29.0",
     "vue": "latest",
